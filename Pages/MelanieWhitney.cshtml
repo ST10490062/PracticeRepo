@@ -1,0 +1,86 @@
+﻿@page
+@model WomenInTechASP.Pages.MelanieWhitneyModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Melanie Perkins & Whitney Wolfe Herd</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #4CAF50;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+            .nav a {
+                margin: 0 10px;
+                color: #4CAF50;
+                text-decoration: none;
+            }
+
+                .nav a:hover {
+                    text-decoration: underline;
+                }
+
+        .bio {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Women in Tech</h1>
+
+        <div class="nav">
+            <a asp-page="/AdaGrace">Ada & Grace</a> |
+            <a asp-page="/MargaretRadia">Margaret & Radia</a> |
+            <a asp-page="/MelanieWhitney">Melanie & Whitney</a> |
+            <a asp-page="/AnneFei">Anne & Fei-Fei</a>
+        </div>
+
+        <div class="card">
+            <h2>Melanie Perkins (1987-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> Perth, Australia</p>
+                <p><strong>Education:</strong> Studied Communications and Psychology at the University of Western Australia (did not complete degree to focus on Canva).</p>
+                <p><strong>Legacy:</strong> Co-founder and CEO of Canva, one of the world's most valuable design software companies, making professional design accessible to everyone.</p>
+                <p><strong>Key Achievement:</strong> Built Canva from a dorm room project into a company valued at over $40 billion with hundreds of millions of monthly users. Started her first company, Fusion Books, while in university.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Whitney Wolfe Herd (1989-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> Salt Lake City, Utah, USA</p>
+                <p><strong>Education:</strong> Bachelor's degree in International Studies from Southern Methodist University.</p>
+                <p><strong>Legacy:</strong> Founder and CEO of Bumble, a dating app that revolutionized online dating by empowering women to make the first move.</p>
+                <p><strong>Key Achievement:</strong> At age 31, became the youngest female CEO to take a company public in the US. Bumble went public in 2021 with a valuation of over $13 billion.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

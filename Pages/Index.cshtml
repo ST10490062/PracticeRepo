@@ -1,0 +1,70 @@
+﻿@page
+@model IndexModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women in Tech</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #4CAF50;
+            text-align: center;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+            .nav a {
+                margin: 0 10px;
+                color: #4CAF50;
+                text-decoration: none;
+            }
+
+                .nav a:hover {
+                    text-decoration: underline;
+                }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Influential Women in Tech</h1>
+
+        <div class="nav">
+            <a asp-page="/AdaGrace">Ada & Grace</a> |
+            <a asp-page="/MargaretRadia">Margaret & Radia</a> |
+            <a asp-page="/MelanieWhitney">Melanie & Whitney</a> |
+            <a asp-page="/AnneFei">Anne & Fei-Fei</a>
+        </div>
+
+        <div class="card">
+            <h2>Welcome!</h2>
+            <p>Click on the links above to learn about 8 influential women in technology.</p>
+            <p>From early pioneers to modern innovators, these women changed the world.</p>
+            <p>Each page features two women with their biographies, education, and key achievements.</p>
+        </div>
+    </div>
+</body>
+</html>

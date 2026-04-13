@@ -1,0 +1,86 @@
+﻿@page
+@model WomenInTechASP.Pages.AdaGraceModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ada Lovelace & Grace Hopper</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #4CAF50;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+            .nav a {
+                margin: 0 10px;
+                color: #4CAF50;
+                text-decoration: none;
+            }
+
+                .nav a:hover {
+                    text-decoration: underline;
+                }
+
+        .bio {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Women in Tech</h1>
+
+        <div class="nav">
+            <a asp-page="/AdaGrace">Ada & Grace</a> |
+            <a asp-page="/MargaretRadia">Margaret & Radia</a> |
+            <a asp-page="/MelanieWhitney">Melanie & Whitney</a> |
+            <a asp-page="/AnneFei">Anne & Fei-Fei</a>
+        </div>
+
+        <div class="card">
+            <h2>Ada Lovelace (1815-1852)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> London, England</p>
+                <p><strong>Education:</strong> Tutored in mathematics and science by private tutors including Mary Somerville and Augustus De Morgan. Studied at the University of London.</p>
+                <p><strong>Legacy:</strong> Often considered the world's first computer programmer. She wrote the first algorithm intended for Charles Babbage's Analytical Engine in the 1840s - nearly 100 years before the first modern computer was built.</p>
+                <p><strong>Key Achievement:</strong> Her notes on the Analytical Engine included what is recognized as the first computer program. The Ada programming language was named in her honor.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Grace Hopper (1906-1992)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> New York City, USA</p>
+                <p><strong>Education:</strong> PhD in Mathematics from Yale University (1934), Master's from Yale, Bachelor's from Vassar College.</p>
+                <p><strong>Legacy:</strong> A pioneering computer scientist and United States Navy rear admiral. She developed the first compiler for a programming language and popularized machine-independent programming languages.</p>
+                <p><strong>Key Achievement:</strong> Led the team that created COBOL (Common Business-Oriented Language), which is still used in business systems today. Also popularized the term "debugging" after removing a moth from a computer.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+﻿@page
+@model WomenInTechASP.Pages.MargaretRadiaModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Margaret Hamilton & Radia Perlman</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #4CAF50;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+            .nav a {
+                margin: 0 10px;
+                color: #4CAF50;
+                text-decoration: none;
+            }
+
+                .nav a:hover {
+                    text-decoration: underline;
+                }
+
+        .bio {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Women in Tech</h1>
+
+        <div class="nav">
+            <a asp-page="/AdaGrace">Ada & Grace</a> |
+            <a asp-page="/MargaretRadia">Margaret & Radia</a> |
+            <a asp-page="/MelanieWhitney">Melanie & Whitney</a> |
+            <a asp-page="/AnneFei">Anne & Fei-Fei</a>
+        </div>
+
+        <div class="card">
+            <h2>Margaret Hamilton (1936-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> Paoli, Indiana, USA</p>
+                <p><strong>Education:</strong> Bachelor's degree in Mathematics from Earlham College (1958). Later studied graduate mathematics at MIT.</p>
+                <p><strong>Legacy:</strong> Led the team that developed the onboard flight software for NASA's Apollo missions. Her work was critical to the success of the first Moon landing.</p>
+                <p><strong>Key Achievement:</strong> Created the concept of asynchronous software and priority scheduling. Her team's software prevented an abort of the Apollo 11 landing. She coined the term "software engineering."</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Radia Perlman (1951-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> Portsmouth, Virginia, USA</p>
+                <p><strong>Education:</strong> PhD in Computer Science from MIT (1988), Master's and Bachelor's from MIT.</p>
+                <p><strong>Legacy:</strong> Known as the "Mother of the Internet" for her invention of the Spanning Tree Protocol (STP), which is fundamental to how networks operate today.</p>
+                <p><strong>Key Achievement:</strong> Her work made Ethernet scalable and robust, allowing large networks to function without loops. She holds over 100 patents and has made numerous contributions to network security and design.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

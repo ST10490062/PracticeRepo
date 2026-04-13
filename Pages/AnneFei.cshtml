@@ -1,0 +1,86 @@
+﻿@page
+@model WomenInTechASP.Pages.AnneFeiModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anne Wojcicki & Fei-Fei Li</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #4CAF50;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .nav {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+            .nav a {
+                margin: 0 10px;
+                color: #4CAF50;
+                text-decoration: none;
+            }
+
+                .nav a:hover {
+                    text-decoration: underline;
+                }
+
+        .bio {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Women in Tech</h1>
+
+        <div class="nav">
+            <a asp-page="/AdaGrace">Ada & Grace</a> |
+            <a asp-page="/MargaretRadia">Margaret & Radia</a> |
+            <a asp-page="/MelanieWhitney">Melanie & Whitney</a> |
+            <a asp-page="/AnneFei">Anne & Fei-Fei</a>
+        </div>
+
+        <div class="card">
+            <h2>Anne Wojcicki (1973-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> San Mateo County, California, USA</p>
+                <p><strong>Education:</strong> Bachelor's degree in Biology from Yale University (1996).</p>
+                <p><strong>Legacy:</strong> Co-founder and CEO of 23andMe, a personal genomics and biotechnology company that brought DNA testing directly to consumers.</p>
+                <p><strong>Key Achievement:</strong> Made genetic testing accessible and affordable to the public. Her company has collected genetic data from millions of people, advancing research in personalized medicine and genetic health.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Fei-Fei Li (1976-present)</h2>
+            <div class="bio">
+                <p><strong>Born:</strong> Beijing, China (raised in Chengdu, then immigrated to the US at age 16)</p>
+                <p><strong>Education:</strong> PhD in Electrical Engineering from Caltech (2005), Bachelor's in Physics from Princeton University (1999).</p>
+                <p><strong>Legacy:</strong> Co-director of Stanford's Human-Centered AI Institute and creator of ImageNet, which revolutionized computer vision and deep learning.</p>
+                <p><strong>Key Achievement:</strong> ImageNet became the catalyst for the modern AI boom - it provided the massive dataset that enabled deep learning algorithms to recognize images with human-level accuracy. Her work fundamentally changed how AI systems learn.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
